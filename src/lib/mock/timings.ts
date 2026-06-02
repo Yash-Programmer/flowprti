@@ -1,0 +1,17 @@
+export const TIMINGS = {
+  DISCOVERY_TOTAL_MS: 12000,
+  DISCOVERY_LINES_PER_8S: 80,
+  REWRITE_CPS: 36,
+  REWRITE_SECTIONS: 3,
+  REWRITE_SECTION_DELAY_MS: 200,
+  DISPATCH_TOTAL_MS: 4000,
+  ONBOARD_DELAY_MS: 1600,
+  PLAN_DELAY_MS: 1200,
+  APPROVE_PLAN_MS: 600,
+  APPROVE_ALL_MS: 800,
+  FETCH_TARGETS_MS: 300,
+  FETCH_INBOX_MS: 400,
+  FETCH_KG_MS: 250,
+}
+
+export const fakeDelay = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
